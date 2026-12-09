@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Oscar Su — UX design student portfolio, featuring research, information design, prototyping and web development." name="description"/>
+<meta content="light dark" name="color-scheme"/>
+<title>Oscar Su | UX Design Portfolio</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+/* Project media gallery — complements the compiled Tailwind theme. */
+.gallery-stage { min-width: 0; width: 100%; display: grid; place-items: center; background: #241c1d; border-radius: .65rem; padding: .5rem; }
+.gallery-main { display:block; width:100%; height:auto; max-height:470px; object-fit:contain; border-radius:.3rem; }
+.gallery-thumbs { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; }
+.gallery-thumb { display:block; width:66px; height:48px; padding:3px; border:2px solid transparent; background:#321c1e; border-radius:.35rem; cursor:pointer; }
+.gallery-thumb[aria-pressed="true"] { border-color:#fff; }
+.gallery-thumb:hover { border-color:#ffb3b3; }
+.gallery-thumb:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+.gallery-thumb img { width:100%;height:100%;object-fit:cover;border-radius:.15rem; }
+.gallery-caption { min-height:1.5em; }
+@media(max-width:640px){.gallery-main{max-height:340px}.gallery-thumb{width:60px;height:46px}}
+</style></head>
+<body class="bg-paper text-ink dark:bg-night dark:text-night-ink font-sans antialiased" id="top">
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-4 focus:z-10 focus:bg-action focus:text-white focus:p-3" href="#main">Skip to content</a>
+<div class="mx-auto max-w-[1440px] px-5 sm:px-10 lg:px-16">
+<header class="flex flex-wrap items-center justify-between gap-4 border-b-2 border-accent dark:border-night-accent py-6">
+<a class="text-2xl font-bold tracking-tight" href="#top">Oscar Su<span aria-hidden="true" class="ml-1 text-accent dark:text-night-accent">.</span></a>
+<nav aria-label="Main navigation">
+<ul class="flex flex-wrap items-center gap-5 sm:gap-9 text-base font-semibold">
+<li><a class="hover:underline underline-offset-4" href="#work">Work</a></li>
+<li><a class="hover:underline underline-offset-4" href="#about">About</a></li>
+<li><a class="hover:underline underline-offset-4" href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<!-- Intro follows the black/red/grey Lab 7 concept. -->
+<section aria-labelledby="hero-title" class="relative py-12 sm:py-16 lg:py-20">
+<p class="text-sm font-bold tracking-wider uppercase text-accent dark:text-night-accent">4th year UX design student · Wilfrid Laurier University</p>
+<h1 class="mt-3 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight" id="hero-title">Designing with purpose<span class="text-accent dark:text-night-accent">.</span></h1>
+<a class="mt-6 inline-flex items-center gap-4 rounded-lg bg-action px-6 py-3 font-semibold text-white hover:bg-[#86242a]" href="#work">View my work <span aria-hidden="true">→</span></a><a class="mt-6 ml-4 inline-flex items-center gap-3 rounded-lg border border-line dark:border-night-line px-6 py-3 font-semibold hover:underline" href="https://github.com/Bobson411">GitHub <span aria-hidden="true">↗</span></a>
+</section>
+<section aria-labelledby="work-title" class="scroll-mt-5 pb-10" id="work">
+<div class="mb-5 flex items-baseline gap-4 justify-between flex-wrap">
+<h2 class="text-3xl font-bold tracking-tight" id="work-title">Selected work</h2>
+<p class="text-sm text-muted dark:text-night-muted">2026 · Academic projects</p>
+</div>
+<div class="grid grid-cols-1 gap-6 lg:gap-8">
+<!-- Column 1: image on the left. -->
+<article class="grid grid-cols-1 lg:grid-cols-2 overflow-hidden rounded-xl border border-line dark:border-night-line bg-panel dark:bg-night-panel">
+<figure class="flex min-h-64 lg:min-h-[420px] flex-col justify-center gap-3 bg-[#742a30] p-5 sm:p-8 project-gallery"><div class="gallery-stage"><img alt="Recording Booth website with purple navigation and an orange station heading" class="gallery-main" height="622" src="assets/makerspace.jpg" width="504"/></div><figcaption aria-live="polite" class="gallery-caption text-sm text-white text-center">Final group website design</figcaption><div aria-label="Choose project image" class="gallery-thumbs" role="group"><button aria-label="Final group website design" aria-pressed="true" class="gallery-thumb" data-alt="Recording Booth website with purple navigation and an orange station heading" data-caption="Final group website design" data-src="assets/makerspace.jpg" type="button"><img alt="" loading="lazy" src="assets/makerspace.jpg"/></button><button aria-label="Station poster · coursework mockup" aria-pressed="false" class="gallery-thumb" data-alt="Recording Booth information poster with station render, map and access instructions" data-caption="Station poster · coursework mockup" data-src="assets/makerspace-poster.jpg" type="button"><img alt="" loading="lazy" src="assets/makerspace-poster.jpg"/></button><button aria-label="Early poster sketch" aria-pressed="false" class="gallery-thumb" data-alt="Hand-drawn layout with a photograph, heading, information blocks, map and QR placeholder" data-caption="Early poster sketch" data-src="assets/makerspace-sketch.jpg" type="button"><img alt="" loading="lazy" src="assets/makerspace-sketch.jpg"/></button></div><p class="text-xs text-white text-center">Select a thumbnail to explore the project.</p></figure>
+<div class="flex flex-col justify-center p-6 sm:p-10 lg:p-12">
+<p class="text-xs font-bold uppercase tracking-wider text-accent dark:text-night-accent">01 / Information design · UX205</p>
+<h3 class="mt-3 text-3xl sm:text-4xl font-bold tracking-tight leading-tight">Makerspace Station Website</h3>
+<p class="mt-5 text-base sm:text-lg leading-relaxed text-muted dark:text-night-muted">Our team designed a six-page website to guide first-time users through the Recording Booth and DIY A/V station at Laurier’s Makerspace. We organized the equipment, safety information and planning instructions into a consistent, easy-to-follow experience. My contribution included reviewing the navigation, readability and support information.</p>
+<div class="mt-6"><h4 class="text-base font-semibold">Design decisions</h4><p class="mt-2 leading-relaxed text-muted dark:text-night-muted">We used Laurier's colours, clear headings, colour-coded equipment access levels and numbered planning steps. My review identified opportunities to make all six pages easier to find and to improve troubleshooting information.</p></div>
+<div class="mt-6"><h4 class="text-xs font-bold uppercase tracking-wider text-accent dark:text-night-accent">Tools &amp; skills</h4><ul class="mt-3 flex flex-wrap gap-2"><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Figma</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Information design</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Accessibility</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Navigation design</li></ul></div></div>
+</article>
+<!-- Column 2: image on the right, as in Lab 7. -->
+<article class="grid grid-cols-1 lg:grid-cols-2 overflow-hidden rounded-xl border border-line dark:border-night-line bg-panel dark:bg-night-panel">
+<figure class="flex min-h-64 lg:min-h-[420px] flex-col justify-center gap-3 bg-[#742a30] p-5 sm:p-8 lg:order-2 project-gallery"><div class="gallery-stage"><img alt="Cardboard NightSafe device with two large coloured buttons and a translucent light window" class="gallery-main" height="484" src="assets/nightsafe-front.jpg" width="737"/></div><figcaption aria-live="polite" class="gallery-caption text-sm text-white text-center">Finished cardboard prototype · front view</figcaption><div aria-label="Choose project image" class="gallery-thumbs" role="group"><button aria-label="Finished cardboard prototype · front view" aria-pressed="true" class="gallery-thumb" data-alt="Cardboard NightSafe device with two large coloured buttons and a translucent light window" data-caption="Finished cardboard prototype · front view" data-src="assets/nightsafe-front.jpg" type="button"><img alt="" loading="lazy" src="assets/nightsafe-front.jpg"/></button><button aria-label="Prototype views and internal components" aria-pressed="false" class="gallery-thumb" data-alt="Four photographs showing the top, front, side and Arduino wiring inside the NightSafe prototype" data-caption="Prototype views and internal components" data-src="assets/nightsafe-views.jpg" type="button"><img alt="" loading="lazy" src="assets/nightsafe-views.jpg"/></button><button aria-label="Wokwi circuit simulation and Arduino code" aria-pressed="false" class="gallery-thumb" data-alt="Arduino Uno connected to two switches, a buzzer and a circular LED strip alongside the sketch code" data-caption="Wokwi circuit simulation and Arduino code" data-src="assets/nightsafe-wokwi.jpg" type="button"><img alt="" loading="lazy" src="assets/nightsafe-wokwi.jpg"/></button></div><p class="text-xs text-white text-center">Select a thumbnail to explore the project.</p></figure>
+<div class="flex flex-col justify-center p-6 sm:p-10 lg:p-12 lg:order-1">
+<p class="text-xs font-bold uppercase tracking-wider text-accent dark:text-night-accent">02 / Prototyping · UX201</p>
+<h3 class="mt-3 text-3xl sm:text-4xl font-bold tracking-tight leading-tight">NightSafe</h3>
+<p class="mt-5 text-base sm:text-lg leading-relaxed text-muted dark:text-night-muted">NightSafe is a group project exploring a low-cost, portable night light and safety alert for people experiencing homelessness and people with disabilities. We built a working cardboard prototype using an Arduino Uno, two large push buttons, an LED ring and a buzzer.</p>
+<div class="mt-6"><h4 class="text-base font-semibold">Accessibility approach</h4><p class="mt-2 leading-relaxed text-muted dark:text-night-muted">The two controls separate lighting from the alert function. The prototype includes a white ring light and an audible alarm with flashing red and white light. The physical build and Wokwi simulation helped us explore the interaction before refining the enclosure.</p></div>
+<div class="mt-6"><h4 class="text-xs font-bold uppercase tracking-wider text-accent dark:text-night-accent">Tools &amp; skills</h4><ul class="mt-3 flex flex-wrap gap-2"><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Arduino</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Physical prototyping</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Inclusive design</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Interaction design</li></ul></div><a class="mt-6 font-semibold underline underline-offset-4 text-accent dark:text-night-accent" href="https://wokwi.com/projects/482531344319247361">View Wokwi simulation <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="grid grid-cols-1 lg:grid-cols-2 overflow-hidden rounded-xl border border-line dark:border-night-line bg-panel dark:bg-night-panel">
+<figure class="flex min-h-64 lg:min-h-[420px] flex-col justify-center gap-3 bg-[#742a30] p-5 sm:p-8 project-gallery"><div class="gallery-stage"><img alt="Study slide comparing Google Flights and Kayak; both performed similarly" class="gallery-main" height="677" src="assets/research-finding.jpg" width="1198"/></div><figcaption aria-live="polite" class="gallery-caption text-sm text-white text-center">Research question and key finding</figcaption><div aria-label="Choose project image" class="gallery-thumbs" role="group"><button aria-label="Research question and key finding" aria-pressed="true" class="gallery-thumb" data-alt="Study slide comparing Google Flights and Kayak; both performed similarly" data-caption="Research question and key finding" data-src="assets/research-finding.jpg" type="button"><img alt="" loading="lazy" src="assets/research-finding.jpg"/></button><button aria-label="Study methodology and benchmark" aria-pressed="false" class="gallery-thumb" data-alt="Task, success criteria, measures, sample of eight per platform and 80 percent completion target" data-caption="Study methodology and benchmark" data-src="assets/research-method.jpg" type="button"><img alt="" loading="lazy" src="assets/research-method.jpg"/></button><button aria-label="Completion results" aria-pressed="false" class="gallery-thumb" data-alt="Both platforms achieved eight out of eight completions, but the confidence interval did not establish the population target" data-caption="Completion results" data-src="assets/research-target.jpg" type="button"><img alt="" loading="lazy" src="assets/research-target.jpg"/></button><button aria-label="Root cause hypothesis" aria-pressed="false" class="gallery-thumb" data-alt="Pilot user struggled to find the one-way selector; its visual prominence was a possible cause, not confirmed" data-caption="Root cause hypothesis" data-src="assets/research-root-cause.jpg" type="button"><img alt="" loading="lazy" src="assets/research-root-cause.jpg"/></button><button aria-label="Design recommendations" aria-pressed="false" class="gallery-thumb" data-alt="Recommendations to improve visibility of the one-way option, simplify filters and improve results layout" data-caption="Design recommendations" data-src="assets/research-recommendations.jpg" type="button"><img alt="" loading="lazy" src="assets/research-recommendations.jpg"/></button></div><p class="text-xs text-white text-center">Select a thumbnail to explore the project.</p></figure>
+<div class="flex flex-col justify-center p-6 sm:p-10 lg:p-12">
+<p class="text-xs font-bold uppercase tracking-wider text-accent dark:text-night-accent">03 / UX research · UX215</p>
+<h3 class="mt-3 text-3xl sm:text-4xl font-bold tracking-tight leading-tight">Google Flights vs. Kayak</h3>
+<p class="mt-5 text-base sm:text-lg leading-relaxed text-muted dark:text-night-muted">Our team conducted a comparative usability study of Google Flights and Kayak, asking eight participants to find the cheapest one-way flight from Toronto to Vancouver on a specified date. We measured completion, task time and perceived ease of use. All eight participants completed the task on both platforms, with a median ease rating of 6 out of 7.</p>
+<div class="mt-6"><h4 class="text-base font-semibold">Research findings</h4><p class="mt-2 leading-relaxed text-muted dark:text-night-muted">Kayak averaged 125.50 seconds versus 132.38 for Google Flights. The difference was not statistically significant, so our small sample did not support recommending one platform over the other. We suggested making the one-way option easier to find after a difficulty observed during the pilot.</p></div>
+<div class="mt-6"><h4 class="text-xs font-bold uppercase tracking-wider text-accent dark:text-night-accent">Tools &amp; skills</h4><ul class="mt-3 flex flex-wrap gap-2"><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Usability testing</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Task-time analysis</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Benchmarking</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Data visualization</li></ul></div></div>
+</article>
+<article class="grid grid-cols-1 lg:grid-cols-2 overflow-hidden rounded-xl border border-line dark:border-night-line bg-panel dark:bg-night-panel" id="graphic-design">
+<figure class="flex min-h-64 lg:min-h-[420px] flex-col justify-center gap-3 bg-[#742a30] p-5 sm:p-8 lg:order-2 project-gallery"><div class="gallery-stage"><img alt="Two student-designed festival posters using warm pinks, cream typography, a dancer silhouette and a sunset landscape" class="gallery-main" height="1037" src="assets/coachella-posters.jpg" width="1544"/></div><figcaption aria-live="polite" class="gallery-caption text-sm text-white text-center">Coachella 2027 · two promotional posters</figcaption><div aria-label="Choose project image" class="gallery-thumbs" role="group"><button aria-label="Coachella 2027 · two promotional posters" aria-pressed="true" class="gallery-thumb" data-alt="Two student-designed festival posters using warm pinks, cream typography, a dancer silhouette and a sunset landscape" data-caption="Coachella 2027 · two promotional posters" data-src="assets/coachella-posters.jpg" type="button"><img alt="" loading="lazy" src="assets/coachella-posters.jpg"/></button><button aria-label="Coachella · motion poster" aria-pressed="false" class="gallery-thumb" data-alt="Pink and coral poster with a motion-blurred dancer and cream festival typography" data-caption="Coachella · motion poster" data-src="assets/coachella-1.jpg" type="button"><img alt="" loading="lazy" src="assets/coachella-1.jpg"/></button><button aria-label="Coachella · retro landscape poster" aria-pressed="false" class="gallery-thumb" data-alt="Cream-framed poster with a pink sunset, mountains and palm trees" data-caption="Coachella · retro landscape poster" data-src="assets/coachella-2.jpg" type="button"><img alt="" loading="lazy" src="assets/coachella-2.jpg"/></button><button aria-label="Coachella · sticker" aria-pressed="false" class="gallery-thumb" data-alt="Oval sticker with a palm tree and purple-to-pink gradient" data-caption="Coachella · sticker" data-src="assets/coachella-3.jpg" type="button"><img alt="" loading="lazy" src="assets/coachella-3.jpg"/></button><button aria-label="Coachella · save-the-date post" aria-pressed="false" class="gallery-thumb" data-alt="Plum and pink typographic save-the-date graphic" data-caption="Coachella · save-the-date post" data-src="assets/coachella-4.jpg" type="button"><img alt="" loading="lazy" src="assets/coachella-4.jpg"/></button><button aria-label="Coachella · photo collage post" aria-pressed="false" class="gallery-thumb" data-alt="Cream and plum festival collage using concert and landscape imagery" data-caption="Coachella · photo collage post" data-src="assets/coachella-5.jpg" type="button"><img alt="" loading="lazy" src="assets/coachella-5.jpg"/></button><button aria-label="Coachella · billboard design" aria-pressed="false" class="gallery-thumb" data-alt="Wide-format promotional graphic for the festival concept" data-caption="Coachella · billboard design" data-src="assets/coachella-8.jpg" type="button"><img alt="" loading="lazy" src="assets/coachella-8.jpg"/></button><button aria-label="Dracula · gothic illustration jacket" aria-pressed="false" class="gallery-thumb" data-alt="Full black and red book jacket with a vampire, red moon, castle and bats" data-caption="Dracula · gothic illustration jacket" data-src="assets/dracula-1.jpg" type="button"><img alt="" loading="lazy" src="assets/dracula-1.jpg"/></button><button aria-label="Dracula · geometric jacket" aria-pressed="false" class="gallery-thumb" data-alt="Cream and black book jacket with a red title, castle and diagonal typography" data-caption="Dracula · geometric jacket" data-src="assets/dracula-2.jpg" type="button"><img alt="" loading="lazy" src="assets/dracula-2.jpg"/></button><button aria-label="Dracula · patterned jacket" aria-pressed="false" class="gallery-thumb" data-alt="Cream jacket with repeating black and red bat motifs and delicate red borders" data-caption="Dracula · patterned jacket" data-src="assets/dracula-3.jpg" type="button"><img alt="" loading="lazy" src="assets/dracula-3.jpg"/></button></div><p class="text-xs text-white text-center">Select a thumbnail to explore the project.</p></figure>
+<div class="flex flex-col justify-center p-6 sm:p-10 lg:p-12 lg:order-1">
+<p class="text-xs font-bold uppercase tracking-wider text-accent dark:text-night-accent">04 / Graphic design · UX211</p>
+<h3 class="mt-3 text-3xl sm:text-4xl font-bold tracking-tight leading-tight">Graphic Design &amp; Visual Identity</h3>
+<p class="mt-5 text-base sm:text-lg leading-relaxed text-muted dark:text-night-muted">In Graphic Design Studio, I explored typography, composition and visual storytelling through Dracula book jacket designs and a fictional Coachella 2027 promotional campaign. Using Adobe Illustrator, I developed an editorial design collection and a coordinated festival identity across posters, social media graphics, a sticker and billboards.</p>
+<div class="mt-6"><h4 class="text-base font-semibold">Design approach</h4><p class="mt-2 leading-relaxed text-muted dark:text-night-muted">The Dracula jackets explore gothic imagery, negative space, repetition and typography across the full cover spread. For the festival campaign, I used a recurring pink, plum and cream palette, retro-inspired type and contrasting compositions to make the individual pieces distinct but visually cohesive.</p></div>
+<div class="mt-6"><h4 class="text-xs font-bold uppercase tracking-wider text-accent dark:text-night-accent">Tools &amp; skills</h4><ul class="mt-3 flex flex-wrap gap-2"><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Adobe Illustrator</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Typography</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Print layout</li><li class="rounded-md border border-line dark:border-night-line px-3 py-1.5 text-sm font-medium">Visual identity</li></ul></div>
+</div></article>
+</div>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-[1.65fr_1fr] gap-9 border-t-2 border-accent dark:border-night-accent py-8">
+<section aria-labelledby="about-title" class="scroll-mt-5" id="about">
+<h2 class="text-2xl font-bold" id="about-title">About me</h2>
+<p class="mt-3 max-w-2xl leading-relaxed text-muted dark:text-night-muted">I study User Experience Design at Wilfrid Laurier University, combining research, visual communication and technology to design clear, accessible experiences.</p>
+<p class="mt-3 leading-relaxed text-muted dark:text-night-muted">My current toolkit includes Adobe Illustrator, Figma, usability testing, Arduino, HTML and CSS. I enjoy working across print, digital interfaces and physical prototypes.</p>
+</section>
+<section aria-labelledby="contact-title" class="scroll-mt-5" id="contact">
+<h2 class="text-2xl font-bold" id="contact-title">Contact</h2>
+<p class="mt-3 leading-relaxed text-muted dark:text-night-muted">Interested in my work or a future collaboration? You can find my projects and connect with me on GitHub.</p>
+<a class="mt-5 inline-flex gap-3 items-center rounded-lg bg-action px-5 py-3 font-semibold text-white hover:bg-[#86242a]" href="https://github.com/Bobson411">GitHub profile <span aria-hidden="true">↗</span></a>
+</section>
+</div>
+</main>
+<footer class="flex flex-wrap gap-3 justify-between border-t border-line dark:border-night-line py-5 text-sm text-muted dark:text-night-muted">
+<p>© 2026 Oscar Su · UX Design Portfolio</p>
+<a class="underline underline-offset-4" href="#top">Back to top ↑</a>
+</footer>
+</div>
+<script>
+document.querySelectorAll('.project-gallery').forEach(gallery => {
+  const main = gallery.querySelector('.gallery-main');
+  const caption = gallery.querySelector('.gallery-caption');
+  gallery.querySelectorAll('.gallery-thumb').forEach(button => {
+    button.addEventListener('click', () => {
+      main.src = button.dataset.src;
+      main.alt = button.dataset.alt;
+      main.removeAttribute('width'); main.removeAttribute('height');
+      caption.textContent = button.dataset.caption;
+      gallery.querySelectorAll('.gallery-thumb').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+    });
+  });
+});
+</script></body>
+</html>
